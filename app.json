@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "Recetas de tu Madre",
+    "slug": "RecipesApp",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo_negro_cuadrado.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#D6E14B"
+    },
+
+    "android": {
+      "package": "com.pencho12.recipesapp",
+      "permissions": [],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo_negro_cuadrado.png",
+        "backgroundColor": "#D6E14B"
+      },
+      "softwareKeyboardLayoutMode": "resize",
+      "splash": {
+        "image": "./assets/splash.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#D6E14B"
+      }
+    },
+
+    "web": { "favicon": "./assets/favicon.png" },
+    "extra": { "eas": { "projectId": "b90e2297-0fcb-48d7-96dd-b4b18d3008b3" } },
+    "owner": "pencho12",
+    "plugins": ["expo-font", "expo-asset"]
+  }
+}
